@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/roizwaelah/daspos_gr/releases/download/v1.1.0/daspos-v1.1.0.apk",
-  "notes": "Rilis signed release-key. WAJIB uninstall versi debug lama dulu - signature berbeda, data lokal akan hilang (sync cloud dulu)."
+  "versionCode": 4,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/roizwaelah/daspos_gr/releases/download/v1.1.1/daspos-v1.1.1.apk",
+  "notes": "Build release proper (R8, non-debuggable, 13.9MB). Update normal via in-app updater."
 }

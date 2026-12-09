@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/roizwaelah/daspos_gr/releases/download/v1.1.1/daspos-v1.1.1.apk",
-  "notes": "Build release proper (R8, non-debuggable, 13.9MB). Update normal via in-app updater."
+  "versionCode": 5,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/roizwaelah/daspos_gr/releases/download/v1.1.2/daspos-v1.1.2.apk",
+  "notes": "Perbaikan cetak struk Bluetooth (data bertahap + jeda sebelum socket ditutup). Update normal via in-app updater."
 }

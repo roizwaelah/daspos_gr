@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.1.2",
-  "apkUrl": "https://github.com/roizwaelah/daspos_gr/releases/download/v1.1.2/daspos-v1.1.2.apk",
-  "notes": "Perbaikan cetak struk Bluetooth (data bertahap + jeda sebelum socket ditutup). Update normal via in-app updater."
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/roizwaelah/daspos_gr/releases/download/v1.0.1/daspos-v1.0.1.apk",
+  "notes": "In-app updater, toggle modul, modul shift, format struk baru, dukungan printer USB OTG."
 }
